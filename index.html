@@ -77,11 +77,11 @@ return;
 }
 checked=true;
 if(correct)score++;
-if(correct){$("feedback").className="feedback good";$("feedback").textContent=msg+"\\n\\n"+comments[i]}
+if(correct){$("feedback").className="feedback good";$("feedback").textContent=msg+"\n\n"+comments[i]}
 else{
 $("feedback").className=item.type==="love"?"feedback romantic":"feedback bad";
 const intro=i===5?"¡Esta sí estuvo difícil!":"Oh no 😭";
-$("feedback").textContent=intro+" "+msg+"\\n\\n"+comments[i];
+$("feedback").textContent=intro+" "+msg+"\n\n"+comments[i];
 }
 $("feedback").classList.remove("hidden");
 if(item.type!=="ranking"&&item.type!=="love"){
